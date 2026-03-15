@@ -1,0 +1,225 @@
+.rodateto{
+    background-color: rgb(25, 231, 118);
+    color: rgb(0, 0, 0);
+    height: 100px;
+    justify-content: space-between;
+    align-content: center;
+    display: flex;
+    padding: 10px;
+}
+
+.blo{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    width: 950px;
+    padding: 20px;
+    background-color: rgb(255, 255, 255);  
+    flex-wrap: wrap;
+}
+
+.palavras{
+    text-align: left;
+}
+
+.conceito{
+    text-align: center;
+}
+
+.blo2{
+    width: 1000px;
+    border-radius: 20px;
+    justify-content: center;
+    align-content: center;
+    margin: 20px;
+    border-color: black;
+}
+
+.quadrado{
+    height: 20px;
+    width: 20px;
+    color: white;
+    padding: 20px;
+    margin: 10px;
+    background-color: rgb(0, 140, 23);
+    border-radius: 10px;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+}
+
+.blo3{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    background-image: url("assets/1.jpg");
+}
+
+.relogio{
+    width: 100px;
+    height: 100px;
+    margin: 5px;
+}
+
+.verde{
+    color: rgb(25, 231, 118);
+}
+
+.bem{
+    position: fixed;
+    top: 130px;
+    left:1500px;
+    width: 300px;
+    height: 800px;
+}
+
+.avo{
+    position: absolute;
+    top: 170px;
+    left: 70px;
+    width: 300px;
+    height: 600px;
+}
+
+.dblock{
+    display: block;
+    background-color: rgba(152,152,152,0.621);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.dinline{
+    display: inline;
+    background-color: rgba(152,152,152,0.621);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.dflex{
+    display: flex;
+    background-color: rgba(152,152,152,0.621);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.dinlineflex{
+    display: inline-flex;
+    background-color: rgba(152,152,152,0.621);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.dinlineblock{
+    display: inline-block;
+    background-color: rgba(152,152,152,0.621);
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.container-grid{
+    display: grid;
+    background-color: rgba(152,152,152,0.621);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.dinlinegrid{
+    display: inline-grid;
+    background-color: rgba(152,152,152,0.621);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.dflowroot{
+    display: flow-root;
+    background-color: rgba(152,152,152,0.621);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.dtable{
+    display: table;
+    background-color: rgba(152,152,152,0.621);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* corrigidos */
+
+.dblockflex2{
+    display: flex;
+    background-color: rgba(152,152,152,0.621);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.dblockgrid{
+    display: grid;
+    background-color: rgba(152,152,152,0.621);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.dblockflow-root{
+    display: flow-root;
+    background-color: rgba(152,152,152,0.621);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.dinlineflex2{
+    display: inline-flex;
+    background-color: rgba(152,152,152,0.621);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.dinlinegrid2{
+    display: inline-grid;
+    background-color: rgba(152,152,152,0.621);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.dinlineflow-root{
+    display: inline-block;
+    background-color: rgba(152,152,152,0.621);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.item{
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #333;
+    font-size: 1.2em;
+}
+
+.grid-bloco{
+    display: grid;
+    grid-template-columns: repeat(2,40px);
+}
+
+.grid-inline{
+    display: inline-grid;
+    grid-template-columns: repeat(2,40px);
+    vertical-align: middle;
+}
